@@ -1,0 +1,10 @@
+{
+  "description": "A learning portal where students access course modules while attendance is automatically recorded, helping educators track participation and module engagement.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
